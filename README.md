@@ -12,3 +12,7 @@ Open `index.html` to play in a regular browser. Use a local HTTP server if you w
 ## Telegram
 
 After publication approval, host the five runtime files over HTTPS and configure a Telegram Mini App to open the resulting URL. The Telegram Web App bridge is the only external runtime script. It supplies the native Back button and opens the contact in Telegram. The game also works when the bridge is unavailable. A public link and live Telegram verification require a deployment and an app configuration.
+
+## AD Build Log
+
+Follow [AD Build Log on Telegram](https://t.me/domnichev_build) for project updates on software development, automation and analytics. Share what you are building or suggest an improvement in the channel comments.
